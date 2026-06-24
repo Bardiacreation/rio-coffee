@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>نمونه‌ی اختصاصی برای قهوه ریو · موشن‌دیزاین — بردیا بابایی</title>
+<meta name="description" content="یک نمونه‌ی رایگانِ موشن‌دیزاین و محتوای دیجیتال، ساخته‌شده مخصوص برند قهوه ریو. از بردیا بابایی، هنرمند هوش مصنوعی." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --espresso:#160F09;--espresso-2:#221710;--espresso-3:#2E2015;
+    --paper:#F7F0E3;
+    --copper:#C2682F;--copper-bright:#E58A45;--ember:#9A4220;
+    --cream-text:#F1E7D6;--cream-dim:#C9B79E;
+    --line-dark:rgba(241,231,214,.14);--line-light:rgba(40,25,15,.12);
+    --display:'Fraunces',serif;--fa:'Vazirmatn',system-ui,sans-serif;--maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--fa);background:var(--espresso);color:var(--cream-text);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  section{position:relative}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+  header.scrolled{background:rgba(22,15,9,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-dark)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img{height:44px;width:auto}
+  nav.menu{display:flex;gap:30px;align-items:center}
+  nav.menu a{font-size:15px;color:var(--cream-dim);transition:color .25s;position:relative}
+  nav.menu a:hover{color:var(--cream-text)}
+  nav.menu a::after{content:"";position:absolute;right:0;bottom:-6px;height:2px;width:0;background:var(--copper);transition:width .3s}
+  nav.menu a:hover::after{width:100%}
+  .btn{font-family:var(--fa);font-weight:500;font-size:15px;cursor:pointer;padding:12px 24px;border-radius:40px;border:1px solid transparent;transition:.25s;display:inline-flex;align-items:center;gap:9px}
+  .btn-gold{background:var(--copper);color:#fff}
+  .btn-gold:hover{background:var(--copper-bright);transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line-dark);color:var(--cream-text)}
+  .btn-ghost:hover{border-color:var(--copper);color:var(--copper-bright)}
+  .menu-toggle{display:none;background:none;border:0;color:var(--cream-text);cursor:pointer}
+
+  .hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;overflow:hidden}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,15,9,.55) 0%,rgba(22,15,9,.74) 55%,var(--espresso) 100%)}
+  .bg-video{width:100%;height:100%;object-fit:cover}
+  .hero-inner{position:relative;z-index:2;max-width:820px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:1.5px;color:var(--copper-bright);margin-bottom:24px;font-weight:500}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--copper);box-shadow:0 0 12px var(--copper)}
+  h1.hero-title{font-weight:900;font-size:clamp(34px,6vw,72px);line-height:1.12;letter-spacing:-1px;margin-bottom:22px}
+  h1.hero-title .gold{color:var(--copper-bright)}
+  .hero p.lead{font-size:clamp(16px,2.2vw,20px);color:var(--cream-dim);max-width:600px;margin-bottom:18px}
+  .ai-note{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--cream-dim);border:1px solid var(--line-dark);padding:8px 16px;border-radius:30px;margin-bottom:30px}
+  .ai-note b{color:var(--copper-bright);font-weight:600}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+  .byline{font-size:14px;color:var(--cream-dim)}
+  .byline b{color:var(--cream-text);font-weight:600}
+  .scroll-hint{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;color:var(--cream-dim);font-size:12px;letter-spacing:2px;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .scroll-hint .line{width:1px;height:36px;background:linear-gradient(var(--copper),transparent);animation:drip 2.2s infinite}
+  @keyframes drip{0%{opacity:.2;transform:scaleY(.3);transform-origin:top}50%{opacity:1;transform:scaleY(1)}100%{opacity:.2;transform:scaleY(.3);transform-origin:bottom}}
+
+  .river{background:var(--copper);color:#fff;padding:16px 0;overflow:hidden;white-space:nowrap}
+  .river-track{display:inline-flex;gap:46px;animation:flow 24s linear infinite;will-change:transform}
+  .river:hover .river-track{animation-play-state:paused}
+  .river span{font-family:var(--display);font-size:22px;font-weight:600;display:inline-flex;align-items:center;gap:46px}
+  .river span::after{content:"\25E6";color:var(--ember)}
+  @keyframes flow{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+  .band{padding:100px 0}
+  .band.light{background:var(--paper);color:var(--espresso)}
+  .sec-head{margin-bottom:48px;max-width:680px}
+  .sec-head .kicker{font-size:13px;letter-spacing:3px;color:var(--copper);font-weight:600;margin-bottom:14px;display:block}
+  .band.light .sec-head .kicker{color:var(--ember)}
+  .sec-head h2{font-weight:900;font-size:clamp(28px,4.5vw,46px);line-height:1.15;letter-spacing:-.5px}
+  .sec-head p{margin-top:16px;color:var(--cream-dim);font-size:17px}
+  .band.light .sec-head p{color:#6b5a48}
+
+  /* Showcase */
+  .show-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .vid{position:relative;border-radius:20px;overflow:hidden;background:#0c0805;aspect-ratio:16/9;border:1px solid var(--line-dark)}
+  .vid video{width:100%;height:100%;object-fit:cover;display:block}
+  .vid .tag{position:absolute;top:14px;right:14px;background:rgba(22,15,9,.7);backdrop-filter:blur(6px);color:var(--cream-text);font-size:13px;padding:6px 14px;border-radius:30px;border:1px solid var(--line-dark)}
+  .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  .frames .f{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#0c0805;border:1px solid var(--line-dark)}
+  .frames .f img{width:100%;height:100%;object-fit:cover}
+
+  /* Quote */
+  .quote{padding:90px 0;text-align:center}
+  .quote q{font-family:var(--display);font-size:clamp(24px,4vw,40px);font-style:italic;line-height:1.4;color:var(--cream-text);display:block;max-width:860px;margin:0 auto 22px}
+  .quote .by{color:var(--copper-bright);font-size:16px}
+
+  /* Offer */
+  .offer-lead{font-size:18px;color:#6b5a48;max-width:720px;margin-bottom:44px}
+  .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc .s{background:#fff;border:1px solid var(--line-light);border-radius:18px;padding:26px;transition:transform .3s,box-shadow .3s}
+  .svc .s:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(40,25,15,.14)}
+  .svc .num{font-family:var(--display);font-size:15px;color:#fff;background:var(--copper);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
+  .svc h3{font-size:19px;color:var(--espresso);margin-bottom:8px}
+  .svc p{font-size:14.5px;color:#7a6957;line-height:1.7}
+
+  /* Contact */
+  .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .contact h2{font-weight:900;font-size:clamp(28px,4.5vw,44px);line-height:1.18;letter-spacing:-.5px;margin-bottom:16px}
+  .contact .lead{color:var(--cream-dim);font-size:17px;margin-bottom:30px;max-width:520px}
+  .cbtns{display:flex;flex-direction:column;gap:12px}
+  .cline{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line-dark);border-radius:16px;transition:.25s;background:var(--espresso-2)}
+  .cline:hover{border-color:var(--copper);transform:translateY(-2px)}
+  .cline .ic{width:42px;height:42px;border-radius:12px;background:var(--espresso-3);display:grid;place-items:center;flex:none;color:var(--copper-bright)}
+  .cline .k{font-size:12px;color:var(--cream-dim)}
+  .cline .v{font-size:16px;color:var(--cream-text);direction:ltr;text-align:right}
+  .pdf-link{display:inline-flex;align-items:center;gap:9px;margin-top:24px;color:var(--copper-bright);font-size:15px;border-bottom:1px solid transparent;transition:.25s;width:fit-content}
+  .pdf-link:hover{border-color:var(--copper-bright)}
+
+  footer{border-top:1px solid var(--line-dark);padding:40px 0}
+  .foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
+  .foot img{height:42px}
+  .foot .meta{font-size:13px;color:var(--cream-dim);text-align:left}
+  .foot .meta .ai{color:var(--copper-bright);margin-bottom:4px}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:980px){.contact{grid-template-columns:1fr;gap:34px}.svc{grid-template-columns:1fr}}
+  @media (max-width:680px){
+    nav.menu{display:none}.menu-toggle{display:grid;place-items:center}
+    .show-grid{grid-template-columns:1fr}.frames{grid-template-columns:1fr}
+    .band{padding:70px 0}.header-cta{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="قهوه ریو"><img src="assets/logo.png" alt="RIO COFFEE — قهوه ریو" /></a>
+    <nav class="menu">
+      <a href="#work">نمونه‌ها</a>
+      <a href="#offer">پیشنهاد همکاری</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a href="#contact" class="btn btn-gold header-cta">همکاری با من</a>
+    <button class="menu-toggle" aria-label="منو" onclick="document.querySelector('.menu').style.display='flex'">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media">
+    <video class="bg-video" autoplay muted loop playsinline poster="assets/poster-swirl.jpg">
+      <source src="assets/hero-swirl.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow"><span class="dot"></span>نمونه‌ی اختصاصی · برای قهوه ریو</span>
+    <h1 class="hero-title">قهوه‌ی شما حرفه‌ایه.<br><span class="gold">بذارید تصویرش هم باشه.</span></h1>
+    <p class="lead">یک نمونه‌ی رایگان که مخصوص برند ریو ساخته‌ام — موشن‌دیزاین و تصاویری با همون حسِ گرم، تیره و طلاییِ قهوه ریو.</p>
+    <span class="ai-note"><b>✷</b> تمام تصاویر و ویدیوهای این صفحه با هوش مصنوعی تولید شده‌اند</span>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-gold">تماشای نمونه‌ها</a>
+      <a href="#contact" class="btn btn-ghost">همکاری با من</a>
+    </div>
+    <div class="byline">از <b>بردیا بابایی</b> · هنرمند هوش مصنوعی (AI Artist) · بیش از ۴ سال تجربه</div>
+  </div>
+  <div class="scroll-hint"><span>اسکرول</span><span class="line"></span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="river" aria-hidden="true">
+  <div class="river-track">
+    <span>موشن‌دیزاین</span><span>ریلز و استوری</span><span>هیرو محصول</span><span>لوگو موشن</span><span>محتوای اینستاگرام</span>
+    <span>موشن‌دیزاین</span><span>ریلز و استوری</span><span>هیرو محصول</span><span>لوگو موشن</span><span>محتوای اینستاگرام</span>
+  </div>
+</div>
+
+<!-- WORK -->
+<section class="band light" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">نمونه‌ها</span>
+      <h2>ساخته‌شده برای ریو.</h2>
+      <p>چند قطعه‌ی موشن و قاب‌های محصول برای اینستاگرام، استوری و تبلیغ — همگی تولیدشده با هوش مصنوعی، مخصوص برند ریو.</p>
+    </div>
+    <div class="show-grid">
+      <div class="vid reveal"><span class="tag">حس قهوه — اکستراکشن</span><video autoplay muted loop playsinline controls poster="assets/poster-espresso.jpg"><source src="assets/espresso.mp4" type="video/mp4"></video></div>
+      <div class="vid reveal"><span class="tag">از دانه تا فنجان</span><video autoplay muted loop playsinline controls poster="assets/poster-grind.jpg"><source src="assets/grind.mp4" type="video/mp4"></video></div>
+      <div class="vid reveal"><span class="tag">بافت و جریان</span><video autoplay muted loop playsinline controls poster="assets/poster-swirl.jpg"><source src="assets/hero-swirl.mp4" type="video/mp4"></video></div>
+      <div class="vid reveal"><span class="tag">دانه‌ی تازه</span><video autoplay muted loop playsinline controls poster="assets/poster-beans.jpg"><source src="assets/beans.mp4" type="video/mp4"></video></div>
+    </div>
+    <div class="frames">
+      <div class="f reveal"><img src="assets/meta-blend.jpg" alt="قاب محصول متا بلند ریو"></div>
+      <div class="f reveal"><img src="assets/latte.jpg" alt="لاته آرت با قهوه ریو"></div>
+      <div class="f reveal"><img src="assets/two-bags.jpg" alt="بسته‌های قهوه ریو روی پیشخوان"></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+  <div class="wrap reveal">
+    <q>به‌جای اینکه بگویم می‌توانم برایتان ویدیو بسازم، ترجیح دادم نشانتان بدهم.</q>
+    <div class="by">— بردیا بابایی، هنرمند هوش مصنوعی</div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="band light" id="offer">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">پیشنهاد همکاری</span>
+      <h2>شما قهوه را می‌سازید — من حضور دیجیتالش را.</h2>
+    </div>
+    <p class="offer-lead reveal">پیشنهادم ساده است: ۰ تا ۱۰۰ کارِ دیجیتال و سوشال‌مدیای ریو را من انجام می‌دهم. به‌عنوان یک هنرمند هوش مصنوعی، این محتوا را سریع‌تر و مقرون‌به‌صرفه‌تر از روش‌های سنتی تولید می‌کنم — بدون اینکه شما درگیر تولید محتوا شوید.</p>
+    <div class="svc">
+      <div class="s reveal"><div class="num">۱</div><h3>تولید محتوای محصول</h3><p>تصویر و ویدیوی محصول و فضا با هوش مصنوعی، با کیفیت تبلیغاتی.</p></div>
+      <div class="s reveal"><div class="num">۲</div><h3>ریلز و استوری</h3><p>کلیپ‌های کوتاه و پرتعامل برای رشد پیج اینستاگرام.</p></div>
+      <div class="s reveal"><div class="num">۳</div><h3>مدیریت اینستاگرام</h3><p>ساخت و چیدمان پیج، تقویم محتوا و انتشار منظم.</p></div>
+      <div class="s reveal"><div class="num">۴</div><h3>هویت بصری و قالب‌ها</h3><p>لوگو موشن، قالب استوری و هایلایت هماهنگ با برند ریو.</p></div>
+      <div class="s reveal"><div class="num">۵</div><h3>کپشن و استراتژی محتوا</h3><p>یک خط محتوایی روشن و حرفه‌ای برای برند.</p></div>
+      <div class="s reveal"><div class="num">۶</div><h3>کمپین و رشد مخاطب</h3><p>طراحی و اجرای تبلیغات برای جذب مشتری واقعی.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div class="reveal">
+      <span class="sec-head kicker" style="color:var(--copper);display:block;margin-bottom:14px;letter-spacing:3px;font-size:13px;font-weight:600">بیایید شروع کنیم</span>
+      <h2>اگر دوست داشتید، بسازیم.</h2>
+      <p class="lead">یک پیام بدهید تا درباره‌ی یک ست محتوای منظم برای قهوه ریو گفت‌وگو کنیم — بدون هیچ تعهدی.</p>
+      <a class="pdf-link" href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>
+        دیدن پورتفولیوی کامل (PDF)
+      </a>
+    </div>
+    <div class="cbtns reveal">
+      <a class="cline" href="mailto:bardiaacreation@gmail.com?subject=همکاری%20با%20قهوه%20ریو">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span>
+        <span><span class="k">ایمیل</span><br><span class="v">bardiaacreation@gmail.com</span></span>
+      </a>
+      <a class="cline" href="https://wa.me/989334102423" target="_blank" rel="noopener">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 21l2.2-5.3A8.5 8.5 0 1121 11.5z"/></svg></span>
+        <span><span class="k">واتساپ</span><br><span class="v">+98 933 410 24 23</span></span>
+      </a>
+      <a class="cline" href="https://instagram.com/bardiaababaeii" target="_blank" rel="noopener">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+        <span><span class="k">اینستاگرام</span><br><span class="v">@bardiaababaeii</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:70px">
+    <footer>
+      <div class="foot">
+        <img src="assets/logo.png" alt="RIO COFFEE — قهوه ریو">
+        <div class="meta">
+          <div class="ai">تمام تصاویر و ویدیوهای این صفحه با هوش مصنوعی تولید شده‌اند.</div>
+          <div>نمونه‌ی پیشنهادیِ موشن‌دیزاین · بردیا بابایی، هنرمند هوش مصنوعی</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</section>
+
+<script>
+  const hdr=document.getElementById('hdr');
+  addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40));
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
